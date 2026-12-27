@@ -1,0 +1,33 @@
+{
+ "n": 5027,
+ "name": "Editorial Illustration Chronicler",
+ "function": "editorial illustration chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#9bf6ff",
+ "layout": "atelier",
+ "port": 50270,
+ "defaults": [
+  34.0,
+  8.5,
+  3.0,
+  6.0
+ ],
+ "result": [
+  25.5,
+  4.25,
+  26.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (editorial illustrations)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 24 h64 v72 H28 Z M28 52 q18-16 32 0 q14 14 32 0 M40 78 h40\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"38\" r=\"7\" fill=\"#9bf6ff\"/></svg>"
+}
